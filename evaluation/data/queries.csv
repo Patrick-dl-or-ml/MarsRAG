@@ -1,0 +1,161 @@
+id,language,question
+C01D,zh,中继窗口为什么要兼顾轨道器过境与接收资源？
+C01E,en,How are rover photos relayed through orbiters?
+C01P,zh,小车看不见地球时怎么把照片捎回来？
+C01T,zh,火星中继网络如何传回科学数据？
+C02D,zh,算往返时间还要不要计入排程和处理？
+C02E,en,How long does a radio signal take to reach Mars from Earth?
+C02P,zh,地球发消息过去要等几分钟才到？
+C02T,zh,地火无线电单程传播时延是多少？
+C03D,zh,三个深空通信设施的经度大约相隔几度？
+C03E,en,Which cities host the Deep Space Network antennas?
+C03P,zh,地球转起来以后谁来接班听探测器的消息？
+C03T,zh,DSN 地面站设在哪里？
+C04D,zh,2023 年 11 月哪几天暂停发送新指令？
+C04E,en,Why suspend commands during solar conjunction?
+C04P,zh,太阳挡在中间会把命令弄乱吗？
+C04T,zh,火星合日为何暂停发送指令？
+C05D,zh,低增益天线的接收范围和数据率有什么特点？
+C05E,en,Which low-gain antenna receives commands on Perseverance?
+C05P,zh,哪根天线能朝着地球直接收发消息？
+C05T,zh,毅力号 UHF 和 X 波段天线有何分工？
+C06D,zh,毅力号着陆时 MRO 的每包时长和附加延迟各是多少？
+C06E,en,How did MRO relay telemetry during landing?
+C06P,zh,车还没站稳，工程师靠什么一段一段看下降数据？
+C06T,zh,MRO 的近实时转发怎样处理着陆遥测？
+C07D,zh,毅力号着陆时哪两座观测站监听超高频载波？
+C07E,en,Which radio observatories listened for the landing carrier?
+C07P,zh,只听到车在发出信号，就能知道降落时的每个动作吗？
+C07T,zh,着陆期间谁负责监听 UHF 载波？
+C08D,zh,一次中继会话要求通信双方各做什么？
+C08E,en,Does every orbital pass result in a relay session?
+C08P,zh,天上飞过一次就一定传过一回照片吗？
+C08T,zh,中继会话与轨道过境如何区分？
+C09D,zh,2026 年 2 至 5 月 TGO 平均每天传输多少兆比特？
+C09E,en,Which European orbiter serves as a backup relay?
+C09P,zh,欧洲的两颗绕火卫星里谁当候补？
+C09T,zh,Mars Express 和 TGO 在中继网络中承担什么角色？
+C10D,zh,戈德斯通火星天线在 1966 年启用时的口径是多少？
+C10E,en,What was the original diameter of the Goldstone Mars antenna?
+C10P,zh,为什么同一面大锅的资料上写了两种大小？
+C10T,zh,戈德斯通火星天线的口径如何变化？
+C11D,zh,34 米波束波导天线使用几面射频反射镜？
+C11E,en,How does a beam waveguide route signals underground?
+C11P,zh,大锅收到的电波怎么拐到地下机房？
+C11T,zh,波束波导天线怎样把信号引入设备室？
+C12D,zh,1986 年旅行者 2 号飞越天王星时最多合用了几副天线？
+C12E,en,Why does the Deep Space Network combine antenna signals?
+C12P,zh,把好几口大锅收到的微弱信号合在一起有什么用？
+C12T,zh,深空网络的天线组阵有何作用？
+M01D,zh,下降时如何匹配车载地图以选择落点？
+M01E,en,How did the sky crane lower the rover during landing?
+M01P,zh,快落地时谁用绳子把车放下去？
+M01T,zh,毅力号地形相对导航怎样辅助着陆？
+M02D,zh,导航相机如何建立三维地形模型来避障？
+M02E,en,How does AutoNav avoid a boulder on the way to a target?
+M02P,zh,前面堵着大石头小车会自己绕过去吗？
+M02T,zh,毅力号 AutoNav 怎样规划路径？
+M03D,zh,车内工作站封管前如何检查样品体积？
+M03E,en,How are drilled core samples sealed and cached?
+M03P,zh,钻到的石头最后放在哪儿？
+M03T,zh,如何采集岩芯并封装样品管？
+M04D,zh,机遇号最后一次与地球通信在何时？
+M04E,en,When was the last contact with Opportunity after the dust storm?
+M04P,zh,那辆靠太阳晒的老车为啥再也没来消息？
+M04T,zh,机遇号沙尘暴失联的原因是什么？
+M05D,zh,2026 年 11 月的通报里为什么优先传诊断数据？
+M05E,en,How did the rover keep in touch after both UHF radios were paused?
+M05P,zh,主电台没反应备用的也不给力时怎么联系地面？
+M05T,zh,毅力号 UHF 通信故障后采用什么链路？
+M06D,zh,七年级学生的获奖提案何时公布？
+M06E,en,Which student proposed the name Perseverance?
+M06P,zh,谁给这辆车想出了坚持不懈这个名字？
+M06T,zh,Perseverance 英文名的含义和命名人是谁？
+M07D,zh,2004 年先后抵达的双车是哪两辆？
+M07E,en,Which two NASA rovers landed in 2004?
+M07P,zh,好奇号跟毅力号是不是同一辆车？
+M07T,zh,NASA 的五辆火星车分别叫什么？
+M08D,zh,古河流三角洲的沉积物可能保存什么？
+M08E,en,Why look for ancient life in Jezero delta sediments?
+M08P,zh,以前有水的地方为啥值得找生命线索？
+M08T,zh,毅力号为什么选择杰泽罗撞击坑？
+M09D,zh,钚衰变热转成电后由什么设备储存？
+M09E,en,What recharges the lithium batteries on Perseverance?
+M09P,zh,这辆车不靠晒太阳怎么有电？
+M09T,zh,毅力号的 MMRTG 怎样供电？
+M10D,zh,机智号总飞行次数和最后一次飞行日期是多少？
+M10E,en,How many flights did Ingenuity complete?
+M10P,zh,车肚子下面带着的小飞机真的飞起来了吗？
+M10T,zh,机智号火星直升机是什么？
+M11D,zh,制氧试验做了几次一共产生多少克氧气？
+M11E,en,How much oxygen was produced by MOXIE?
+M11P,zh,车上的小机器真能把那里的空气变成氧气吗？
+M11T,zh,MOXIE 怎样利用二氧化碳制氧？
+M12D,zh,毅力号有几个驱动轮，几个轮子能独立转向？
+M12E,en,How many Perseverance wheels have steering motors?
+M12P,zh,小车为什么能原地掉头？
+M12T,zh,毅力号的车轮驱动与转向怎样分配？
+M13D,zh,毅力号的防倾覆设计角度和行驶避让角度各是多少？
+M13E,en,How do the design and operational tilt limits differ?
+M13P,zh,明明车再歪一点也不翻，为什么还要绕开斜坡？
+M13T,zh,摇臂悬架如何适应起伏地形？
+M14D,zh,毅力号配有几套计算单元，处理器最高频率是多少？
+M14E,en,Why does Perseverance have two rover compute elements?
+M14P,zh,车上为什么要带两个一样的电脑？
+M14T,zh,毅力号 RCE 的冗余设计是什么？
+M15D,zh,毅力号六台避障相机在车体前后各有几台？
+M15E,en,Where are the hazard cameras mounted on Perseverance?
+M15P,zh,车头车尾盯着地面的眼睛各有几只？
+M15T,zh,HazCam 如何支持近场避障？
+M16D,zh,毅力号两台桅杆导航相机的间距是多少？
+M16E,en,How is distance estimated in blind-drive mode?
+M16P,zh,不边走边看时，小车怎么估摸已经走了多远？
+M16T,zh,桅杆 Navcam 和盲驶里程估算各有什么作用？
+S01D,zh,毅力号两台变焦相机相距多少厘米？
+S01E,en,Which zoom cameras capture stereo panoramas on Perseverance?
+S01P,zh,毅力号用哪双眼睛把远处的山拉近拍成立体照片？
+S01T,zh,Mastcam-Z 能采集哪些类型的图像？
+S02D,zh,毅力号的远程成分探测仪结合了哪三类设备？
+S02E,en,How does SuperCam analyze rocks at a distance?
+S02P,zh,毅力号不用伸手碰石头，怎么知道它大概含有什么？
+S02T,zh,SuperCam 怎样检查岩石成分？
+S03D,zh,谁为 SHERLOC 提供岩石纹理的彩色近照？
+S03E,en,What imagery does WATSON provide for SHERLOC?
+S03P,zh,机械臂查到有机物就能说这里有过生命吗？
+S03T,zh,SHERLOC 与 WATSON 如何协同？
+S04D,zh,PIXL 用哪种射线识别化学元素，装在哪里？
+S04E,en,Which instrument maps elemental chemistry at fine scale on Perseverance?
+S04P,zh,毅力号哪件工具能看清一小粒岩石里有什么元素？
+S04T,zh,PIXL 如何测量岩石的微区组成？
+S05D,zh,MEDA 记录的两种尘埃颗粒属性是什么？
+S05E,en,Which properties of dust particles does MEDA measure?
+S05P,zh,毅力号怎么知道空中的灰有多少、有多粗？
+S05T,zh,MEDA 怎样描述火星近地天气？
+S06D,zh,RIMFAX 沿行车路线的测量间隔约为多少？
+S06E,en,How often does RIMFAX sample along the rover track?
+S06P,zh,毅力号不开挖也能看脚底下的岩层吗？
+S06T,zh,RIMFAX 怎样绘制地下剖面？
+S07D,zh,好奇号的近摄相机先传回什么图像供筛选？
+S07E,en,Why does MAHLI send thumbnails before full images?
+S07P,zh,好奇号伸到石头旁边的放大镜为什么先发小图？
+S07T,zh,MAHLI 如何记录矿物颗粒的纹理？
+S08D,zh,好奇号 ChemCam 的激光器与光谱仪分别装在哪里？
+S08E,en,Where is the ChemCam spectrometer located on Curiosity?
+S08P,zh,好奇号打一下石头，怎么从发出的光看出成分？
+S08T,zh,ChemCam 如何利用等离子体分析元素？
+S09D,zh,CheMin 的一次分析最长约需多少小时？
+S09E,en,Which device on Curiosity uses X-ray diffraction to identify minerals?
+S09P,zh,好奇号分析一份石粉为什么可能要跨好几个晚上？
+S09T,zh,CheMin 如何鉴定火星矿物？
+S10D,zh,SAM 通常把多数岩样加热到大约多少摄氏度？
+S10E,en,Why does SAM heat rock samples on Curiosity?
+S10P,zh,好奇号为什么要把石头烤热再研究冒出来的气体？
+S10T,zh,好奇号 SAM 如何处理岩石样品？
+S11D,zh,DAN 大致能探测地表以下多深的氢？
+S11E,en,Does a hydrogen detection by DAN prove the presence of liquid water?
+S11P,zh,车底下测到了氢，就一定有一池水吗？
+S11T,zh,好奇号 DAN 通过测量什么寻找水的线索？
+S12D,zh,REMS 的基准采样频率和每小时最低记录时长是多少？
+S12E,en,What is the baseline weather sampling schedule for REMS?
+S12P,zh,好奇号每小时测几分钟天气，一秒钟记几次？
+S12T,zh,好奇号 REMS 监测哪些天气量？

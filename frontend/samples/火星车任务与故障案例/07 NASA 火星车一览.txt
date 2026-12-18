@@ -1,0 +1,9 @@
+NASA 火星车一览
+
+NASA 的五辆火星车分别是旅居者号（Sojourner）、勇气号（Spirit）、机遇号（Opportunity）、好奇号（Curiosity）和毅力号（Perseverance）。旅居者号随火星探路者任务于 1997 年抵达。勇气号和机遇号是双车任务，于 2004 年先后在火星不同地点着陆。
+
+好奇号和毅力号是两辆不同的车。好奇号于 2012 年在盖尔撞击坑着陆，研究火星过去的环境是否宜居。毅力号于 2021 年在杰泽罗撞击坑着陆，寻找古老微生物生命留下的迹象，并采集和密封样本，为将来可能的样本返回做准备。毅力号沿用了好奇号的一些设计，所以两辆车外形相似。
+
+着陆地点和时间：https://science.nasa.gov/planetary-science/programs/mars-exploration/mission-timeline/how-we-land-on-mars/
+
+资料来源：https://spaceplace.nasa.gov/mars-rovers/en/

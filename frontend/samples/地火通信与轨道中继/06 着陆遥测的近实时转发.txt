@@ -1,0 +1,7 @@
+着陆遥测的近实时转发
+
+2021 年毅力号着陆时，火星勘测轨道飞行器 MRO 把进入、下降和着陆阶段的工程遥测分成约 5 秒的数据包，经近实时转发链路发向地球。任务方案称这种模式为 pseudo-bent pipe，所列链路附加延迟约为 16 秒。
+
+5 秒表示每包汇集的遥测时段。16 秒描述中继处理带来的延迟。若从地面接收时刻推算火星上的着陆时刻，还必须考虑星际传播时间。
+
+资料来源：https://www.jpl.nasa.gov/news/press_kits/mars_2020/landing/mission/spacecraft/telecommunications/

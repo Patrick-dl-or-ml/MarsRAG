@@ -1,0 +1,7 @@
+机遇号沙尘暴失联
+
+2018 年 6 月，大范围火星沙尘暴遮蔽了机遇号所在地区的阳光。机遇号依赖太阳能电池板供电，光照下降严重影响了可用电力。它在 2018 年 6 月 10 日最后一次与地球通信。
+
+地面团队随后多次发送指令尝试恢复联系。NASA 在 2019 年 2 月 13 日宣布机遇号任务结束。这个案例可用于区分供电不足引发的失联和无线电硬件故障。
+
+资料来源：https://www.nasa.gov/news-release/nasas-record-setting-opportunity-rover-mission-on-mars-comes-to-end/

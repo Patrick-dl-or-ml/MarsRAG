@@ -1,0 +1,7 @@
+毅力号有机物与矿物调查 SHERLOC
+
+SHERLOC 位于毅力号机械臂末端的转塔，结合激光、光谱和影像寻找有机物及可能受水环境改变的矿物。WATSON 为它提供岩石颗粒和表面纹理的彩色近照。
+
+研究时可以把光谱信号同颗粒纹理对照，判断感兴趣的物质位于何处。检测到有机分子只是后续分析的起点，不能仅凭这一信号断定岩石曾经存在生命。
+
+资料来源：https://science.nasa.gov/mission/mars-2020-perseverance/science-instruments/

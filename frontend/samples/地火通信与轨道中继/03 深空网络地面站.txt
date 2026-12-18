@@ -1,0 +1,7 @@
+深空网络地面站
+
+NASA 的深空网络（DSN）由分布在约 120° 经度间隔的三个地面通信设施组成，地点在美国加利福尼亚州戈德斯通、西班牙马德里附近和澳大利亚堪培拉附近。
+
+地球自转时，通信任务可以在不同地点的天线间接力。DSN 给深空探测器发送指令，接收遥测和科学数据，也能用于测定航天器的距离与速度。具体任务仍需要预先调度地面天线。
+
+资料来源：https://www.nasa.gov/directorates/somd/space-communications-navigation-program/what-is-the-deep-space-network/

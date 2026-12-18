@@ -1,0 +1,7 @@
+深空网络七十米天线
+
+深空网络的每处站区配有一座直径 70 米的大型天线，用于跟踪远距离航天器发出的微弱信号。美国戈德斯通站的这座设施有“火星天线”之称。
+
+这座天线在 1966 年投入运行时口径为 64 米。档案中同时出现 64 米和 70 米时，应先核对问题所指的运行时期，避免将历史初值解释成今天的标称口径。
+
+资料来源：https://www.nasa.gov/directorates/somd/space-communications-navigation-program/antennas-of-the-dsn/

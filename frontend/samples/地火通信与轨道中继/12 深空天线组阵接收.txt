@@ -1,0 +1,7 @@
+深空天线组阵接收
+
+天线组阵（arraying）把多副天线接收到的信号合并，用于改善对微弱深空信号的接收。多台接收设备共同服务于同一个观测目标，这与按时间先后由不同站区接班跟踪的安排不同。
+
+以旅行者 2 号为例，1986 年飞越天王星时，深空网络曾合并多达四副天线的信号。这一记录说明组阵规模随任务而变化，不能把四副天线当作火星通信的固定配置。
+
+资料来源：https://www.nasa.gov/directorates/somd/space-communications-navigation-program/antennas-of-the-dsn/

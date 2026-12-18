@@ -1,0 +1,7 @@
+波束波导天线的反射路径
+
+深空网络的 34 米天线包括高效率型和波束波导型。波束波导型使用五面精密射频反射镜，使无线电信号沿管道传入地面以下的设备室。
+
+这种布置把信号汇集位置与部分电子设备的位置分开。温度敏感的接收电子设备可放在受控环境中，减少露天条件对工作环境的影响。反射镜数量描述单座天线内部的传输路径。
+
+资料来源：https://www.nasa.gov/directorates/somd/space-communications-navigation-program/antennas-of-the-dsn/

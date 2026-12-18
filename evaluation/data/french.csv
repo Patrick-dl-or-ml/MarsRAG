@@ -1,0 +1,41 @@
+id,language,question
+C01F,fr,Comment les orbiteurs relaient-ils les photos prises par les rovers ?
+C02F,fr,Combien de temps faut-il à un signal radio pour aller de la Terre à Mars ?
+C03F,fr,Près de quelles villes se trouvent les antennes du réseau de communication avec l’espace lointain ?
+C04F,fr,Pourquoi suspendre l’envoi de commandes lors d’une conjonction solaire ?
+C05F,fr,Quelle antenne à faible gain reçoit les commandes sur Perseverance ?
+C06F,fr,Comment MRO a-t-il relayé les données de télémétrie pendant l’atterrissage ?
+C07F,fr,Quels radiotélescopes étaient à l’écoute de la porteuse pendant l’atterrissage ?
+C08F,fr,Chaque survol donne-t-il lieu à une session de relais ?
+C09F,fr,Quel orbiteur européen sert de relais de secours ?
+C10F,fr,Quel était le diamètre initial de l’antenne Mars de Goldstone ?
+C11F,fr,Comment une antenne à guide d’ondes dirige-t-elle les signaux vers le local souterrain ?
+C12F,fr,Pourquoi le réseau de communication avec l’espace lointain combine-t-il les signaux de plusieurs antennes ?
+M01F,fr,Comment la grue volante a-t-elle déposé le rover sur le sol martien ?
+M02F,fr,Comment AutoNav contourne-t-il un rocher sur le trajet vers sa destination ?
+M03F,fr,Comment les carottes de roche sont-elles scellées et stockées ?
+M04F,fr,Quand Opportunity a-t-il communiqué pour la dernière fois avec la Terre après le début de la tempête de poussière ?
+M05F,fr,Comment le rover est-il resté en contact avec la Terre après la mise en pause des deux radios UHF ?
+M06F,fr,Quel élève a proposé le nom de Perseverance ?
+M07F,fr,Quels sont les deux rovers qui ont atterri sur Mars en 2004 ?
+M08F,fr,Pourquoi rechercher des traces de vie ancienne dans les sédiments du delta de Jezero ?
+M09F,fr,Comment les batteries lithium-ion de Perseverance sont-elles rechargées ?
+M10F,fr,Combien de vols l’hélicoptère Ingenuity a-t-il effectués ?
+M11F,fr,Quelle quantité totale d’oxygène MOXIE a-t-il produite ?
+M12F,fr,Combien de roues de Perseverance disposent d’un moteur de direction ?
+M13F,fr,En quoi la limite d’inclinaison prévue à la conception diffère-t-elle de celle appliquée en conduite ?
+M14F,fr,Pourquoi Perseverance embarque-t-il deux ordinateurs de bord ?
+M15F,fr,Où les caméras de détection des obstacles sont-elles installées sur Perseverance ?
+M16F,fr,Comment la distance parcourue est-elle estimée en conduite à l’aveugle ?
+S01F,fr,Quelles caméras à zoom prennent des panoramas en relief sur Perseverance ?
+S02F,fr,Comment SuperCam analyse-t-il les roches à distance ?
+S03F,fr,Quel type d’images WATSON fournit-il à SHERLOC ?
+S04F,fr,Quel instrument de Perseverance cartographie les éléments chimiques à très petite échelle ?
+S05F,fr,Quelles propriétés des particules de poussière MEDA mesure-t-il ?
+S06F,fr,À quel intervalle RIMFAX effectue-t-il ses mesures le long du trajet du rover ?
+S07F,fr,Pourquoi MAHLI transmet-il des vignettes avant les images en pleine résolution ?
+S08F,fr,Où se trouve le spectromètre de ChemCam sur Curiosity ?
+S09F,fr,Quel appareil de Curiosity identifie les minéraux par diffraction des rayons X ?
+S10F,fr,Pourquoi SAM chauffe-t-il les échantillons de roche à bord de Curiosity ?
+S11F,fr,La détection d’hydrogène par DAN prouve-t-elle la présence d’eau liquide ?
+S12F,fr,À quelle fréquence REMS effectue-t-il normalement ses relevés météorologiques ?

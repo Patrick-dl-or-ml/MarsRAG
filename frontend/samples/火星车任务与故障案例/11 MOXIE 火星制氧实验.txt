@@ -1,0 +1,7 @@
+MOXIE 火星制氧实验
+
+MOXIE 是毅力号搭载的火星原位制氧实验装置。它从稀薄的火星大气吸入二氧化碳，通过电化学过程提取氧，生成氧气。原料来自火星当地的大气。
+
+NASA 喷气推进实验室在 2023 年宣布实验结束。MOXIE 共完成 16 次制氧试验，累计产生 122 克氧气。试验验证了从火星大气制氧的可行性，为未来宇航员用氧和火箭氧化剂提供技术参考。现有装置的产量属于小规模试验。
+
+资料来源：https://www.jpl.nasa.gov/news/nasas-oxygen-generating-experiment-moxie-completes-mars-mission/

@@ -1,0 +1,9 @@
+火星车供电
+
+毅力号的电力主要来自多任务放射性同位素热电发生器（MMRTG）。它把钚-238 自然衰变产生的热转化为电能，给车上的两块可充电锂离子电池充电。电池在设备短时间需要较大功率时提供补充电力。这套供电的能量来源是衰变热，阳光不是毅力号的主要电源。
+
+机遇号用太阳能电池板供电。2018 年的沙尘暴遮蔽了阳光，机遇号可用电力严重下降。同为火星车，机遇号和毅力号所用的电源不同。
+
+机遇号任务资料：https://science.nasa.gov/mission/mars-exploration-rovers-spirit-and-opportunity/
+
+资料来源：https://science.nasa.gov/mission/mars-2020-perseverance/rover-components/

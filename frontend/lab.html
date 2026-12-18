@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MarsRAG · Retrieval lab</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/lab.css">
+  <script src="/static/lab.js" type="module"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/"><span class="mark" aria-hidden="true"></span>MarsRAG</a>
+    <nav><button id="about">Methods</button><a href="/chat">Q&amp;A <span lang="zh">中文</span> ↗</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="orbit" aria-hidden="true"><div class="planet"></div></div>
+      <div class="kicker">Retrieval lab &nbsp; / &nbsp; Mars missions</div>
+      <h1>One archive, three languages</h1>
+      <p>Compare four ways to search 40 Chinese mission notes. Pick a question or write your own.</p>
+    </section>
+    <form id="search">
+      <div class="selector">
+        <label for="examples">Example questions</label>
+        <select id="examples" disabled><option>Loading…</option></select>
+      </div>
+      <div class="query">
+        <label for="query" class="sr">Search the mission archive</label>
+        <textarea id="query" rows="1" maxlength="240" required placeholder="Try RIMFAX or AutoNav" autocomplete="off" enterkeyhint="search"></textarea>
+        <button class="run" disabled>Search <span aria-hidden="true">↗</span></button>
+      </div>
+      <div id="status" role="status">Loading the local benchmark…</div>
+    </form>
+    <div id="workspace" hidden>
+      <section aria-label="Rankings">
+        <div class="caption"><h2>Retrieval method</h2><span id="rankLabel">Target rank</span></div>
+        <div id="methods"></div>
+        <div class="caption"><h2 id="ranking">Top results</h2><span id="total"></span></div>
+        <div id="matches"></div>
+      </section>
+      <article id="evidence" aria-live="polite"></article>
+    </div>
+    <footer><span>MarsRAG &nbsp; / &nbsp; Cross-language retrieval</span><a href="/docs">API docs ↗</a></footer>
+  </main>
+  <dialog id="info" aria-labelledby="infoTitle">
+    <form method="dialog"><button aria-label="Close">×</button></form>
+    <h2 id="infoTitle">How rankings work</h2>
+    <p>Each example has one labeled document. A rank shows where it appeared in the top five. Select a method to compare its results and inspect the evidence.</p>
+    <dl>
+      <dt>BM25</dt><dd>Matches Chinese character pairs, words and numbers. Unmatched documents are omitted.</dd>
+      <dt>Dense</dt><dd>Orders documents by cosine similarity from Qwen3 Embedding 0.6B.</dd>
+      <dt>Equal fusion</dt><dd>Combines reciprocal ranks with equal weights and an offset of 10.</dd>
+      <dt>Adaptive fusion</dt><dd>Gives BM25 between 5% and 45% weight according to how much of the query vocabulary occurs in the archive.</dd>
+    </dl>
+    <p>The 200 examples replay saved cosine scores. Custom queries use BM25 unless the local embedding service is enabled. French summaries are reading aids, excluded from retrieval.</p>
+  </dialog>
+</body>
+</html>

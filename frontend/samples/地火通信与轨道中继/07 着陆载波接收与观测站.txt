@@ -1,0 +1,7 @@
+着陆载波接收与观测站
+
+任务团队安排美国格林班克（Green Bank）和德国埃费尔斯贝格（Effelsberg）两座射电观测站，在仍有直接视线时监听毅力号着陆阶段的 UHF 载波。连续载波可提供无线电信号是否存在的线索。
+
+地面监听与解读详细工程遥测是两项不同任务。若问题询问当时可监听载波的观测站，需要给出站名。若问题要求还原每个下降动作，还需查阅轨道器转发的数据。
+
+资料来源：https://www.jpl.nasa.gov/news/press_kits/mars_2020/landing/mission/spacecraft/telecommunications/

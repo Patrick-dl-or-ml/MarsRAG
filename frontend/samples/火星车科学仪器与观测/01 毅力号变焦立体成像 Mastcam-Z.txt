@@ -1,0 +1,7 @@
+毅力号变焦立体成像 Mastcam-Z
+
+毅力号桅杆上的 Mastcam-Z 是双目变焦相机系统，能够对远处目标调焦、变焦并获取彩色全景、立体图像和视频。两个镜头相距约 24.2 厘米。
+
+变焦改变取景范围，两个观测位置则为估计场景深度提供视差。区分这两个作用有助于解释同一目标为何既有环境全景，又有局部放大与立体视图。
+
+资料来源：https://science.nasa.gov/mission/mars-2020-perseverance/science-instruments/
